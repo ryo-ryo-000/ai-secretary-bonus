@@ -15,11 +15,27 @@
 
 ## 入れ方（AI秘書に頼むのがいちばん簡単です）
 
-1. 上の表のダウンロードのリンクを開き、「Assets」から 2 つのファイルを落とします
-   - アプリの ZIP（例：`AIWritingStudio-0.2.1.zip`・`AI-Secretary-Desk-0.9.77-Apple-Silicon.zip`）
-   - AI秘書向けの入れ方の手引き（`…setup-guide….md`・`…SETUP-FOR-AI….md`）
-2. Cursor・Codex・Claude などの AI秘書に、手引きの .md を渡して「これを読んで入れて」と頼みます
-3. AI Writing Studio をはじめて開くと「特典の合言葉」を聞かれます。合言葉は、**教材の最後の「特典のアプリ」の節**に書いてあります
+Cursor・Codex・Claude などの AI秘書に、次の文をまるごと貼ってください。
+
+```
+次のページを読んで、『AI秘書の作り方』の特典の2つのアプリ（AI Writing Studio と AI秘書の仕事部屋）を、この Mac に入れて準備して。
+https://github.com/ryo-ryo-000/ai-secretary-bonus#readme
+特典の合言葉は、私が自分でアプリに入れるので聞かなくていいよ。
+```
+
+**特典の合言葉**：AI Writing Studio も AI秘書の仕事部屋も、はじめて開いたときに「特典の合言葉」を聞かれます（2 つとも同じ合言葉）。合言葉は**教材の中**に書いてあります。AI秘書には渡さず、自分でアプリに入れてください。
+
+### このページを読んだ AI秘書へ
+
+1. 上の「最新の版」の表の 2 つのリンクを開き、それぞれの Assets から、アプリの ZIP と、AI 向けの手引き（`AWS-AI-setup-guide-<版>.md`・`AI-Secretary-Desk-SETUP-FOR-AI-<版>.md`）を落としてください
+2. それぞれの手引きのとおりに準備してください
+3. 特典の合言葉は聞かないでください。ユーザーが自分でアプリに入れます
+
+### 自分で入れるとき
+
+1. 上の表のリンクから、アプリの ZIP を落として開きます
+2. 出てきた `.app` を「アプリケーション」フォルダに移して、ダブルクリックで開きます（詳しくは ZIP の中の案内）
+3. X記事・note の下書きを手伝う Chrome 拡張（AI Writing Studio の Assets にある `AWS-XDraftHelper-<版>.zip`）を使うとき：ZIP を開く → Chrome で `chrome://extensions` → 右上の「デベロッパーモード」をオン → 「パッケージ化されていない拡張機能を読み込む」→ 開いてできたフォルダを選ぶ
 
 ## 気をつけること
 
