@@ -8,7 +8,7 @@
 | アプリ | できること | 最新の版 | ダウンロード |
 |---|---|---|---|
 | AI Writing Studio | AI秘書と一緒に原稿を書く・直す・届ける | 0.2.2 | [aws-v0.2.2](https://github.com/ryo-ryo-000/ai-secretary-bonus/releases/tag/aws-v0.2.2) |
-| AI秘書の仕事部屋 | AI秘書の仕事（今の状態・日誌・制作・書庫）を 1 つの画面で見渡す | 0.9.77 | [desk-v0.9.77](https://github.com/ryo-ryo-000/ai-secretary-bonus/releases/tag/desk-v0.9.77) |
+| AI秘書の仕事部屋 | AI秘書の仕事（今の状態・日誌・制作・書庫・毎朝の朝刊）を 1 つの画面で見渡す | 0.9.78 | [desk-v0.9.78](https://github.com/ryo-ryo-000/ai-secretary-bonus/releases/tag/desk-v0.9.78) |
 
 - どちらも **Apple シリコン（M1 以降）の Mac 用**で、Apple の公証を受けています。
 - 古い版を含めた全部の版：[Releases の一覧](https://github.com/ryo-ryo-000/ai-secretary-bonus/releases)
